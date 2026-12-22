@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+
+# Downloaded decks and everything measured from them
+corpus/
+out/
+
+# Your own decks never belong in this repo
+decks/
+*.pptx
+*.ppt
+*.key
+*.pdf
